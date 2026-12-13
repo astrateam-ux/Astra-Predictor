@@ -72,17 +72,6 @@ You are reading a person, not a curve. Opponent streak behaviour, post loss aggr
 
 Works across Shuffle, Duel, Stake, Roobet and the rest of the crypto casino circuit, mainstream stuff down to the exotic games hiding three pages deep.
 
-## Install
-
-```bash
-git clone https://github.com/your-org/astra-predictor
-cd astra-predictor
-npm install
-npm run build
-npm start
-```
-
-Or grab the binary from [Releases](../../releases). Opens in under two seconds on a cold machine.
 
 ## Usage
 
